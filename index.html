@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Most Extreme Moments</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      overflow:hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .slide{
+      display:none;
+      animation: fade 0.5s ease;
+    }
+
+    .slide.active{
+      display:flex;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateX(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateX(0);
+      }
+    }
+
+    .glass{
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-slate-900 via-blue-950 to-slate-950 text-white">
+
+  <!-- Main Container -->
+  <div class="w-screen h-screen flex">
+
+    <!-- LEFT SIDE PRESENTATION -->
+    <div class="w-[65%] h-full p-8 flex flex-col justify-between">
+
+      <!-- Slides -->
+      <div class="flex-1 relative">
+
+        <!-- SLIDE 1 -->
+        <div class="slide active h-full flex-col justify-center" id="slide1">
+          <div class="glass rounded-3xl p-10 shadow-2xl">
+            <h1 class="text-6xl font-bold mb-6">
+              The Most Extreme Moments
+            </h1>
+
+            <p class="text-2xl text-gray-300 mb-4">
+              Dangerous Experiences and Crazy Stories
+            </p>
+
+            <div class="mt-10">
+              <p class="text-xl">Rony Questions</p>
+              <p class="text-xl">Olga Answers</p>
+            </div>
+
+            <img
+              class="mt-10 rounded-2xl w-full h-72 object-cover"
+              src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1200&auto=format&fit=crop"
+            />
+          </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="slide h-full flex-col justify-center" id="slide2">
+          <div class="glass rounded-3xl p-10">
+            <h2 class="text-5xl font-bold mb-6">
+              Alexander's Extreme Moment
+            </h2>
+
+            <img
+              class="rounded-2xl w-full h-72 object-cover mb-6"
+              src="img1.jpg"
+            />
+
+            <p class="text-2xl mb-4">
+              <span class="font-bold text-cyan-400">Olga</span>
+              What was the most dangerous experience in your life?
+            </p>
+
+            <p class="text-2xl text-gray-300">
+              <span class="font-bold text-pink-400">Rony</span>
+              Once, a horse started running after me very fast. 
+              It was one of the scariest moments of my life.
+            </p>
+          </div>
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="slide h-full flex-col justify-center" id="slide3">
+          <div class="glass rounded-3xl p-10">
+            <h2 class="text-5xl font-bold mb-6">
+              Describing the Horse
+            </h2>
+
+            <img
+              class="rounded-2xl w-full h-72 object-cover mb-6"
+              src="img2.jpg"
+            />
+
+            <p class="text-2xl mb-4">
+              <span class="font-bold text-cyan-400">Olga</span>
+              How was the horse?
+            </p>
+
+            <p class="text-2xl text-gray-300">
+              <span class="font-bold text-pink-400">Rony</span>
+              The horse was bigger, faster, and more aggressive than 
+              other horses I had seen before.
+            </p>
+          </div>
+        </div>
+
+        <!-- SLIDE 4 -->
+        <div class="slide h-full flex-col justify-center" id="slide4">
+          <div class="glass rounded-3xl p-10">
+            <h2 class="text-5xl font-bold mb-6">
+              Olga's Extreme Experience
+            </h2>
+
+            <img
+              class="rounded-2xl w-full h-72 object-cover mb-6"
+              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop"
+            />
+
+            <p class="text-2xl mb-4">
+              <span class="font-bold text-cyan-400">Rony</span>
+              What happened to Olga?
+            </p>
+
+            <p class="text-2xl text-gray-300">
+              <span class="font-bold text-pink-400">Olga</span>
+              Olga almost fell down while she was driving. 
+              It was an extremely dangerous moment.
+            </p>
+          </div>
+        </div>
+
+        <!-- SLIDE 5 -->
+        <div class="slide h-full flex-col justify-center" id="slide5">
+          <div class="glass rounded-3xl p-10">
+            <h2 class="text-5xl font-bold mb-6">
+              Comparatives & Superlatives
+            </h2>
+
+            <img
+              class="rounded-2xl w-full h-72 object-cover mb-6"
+              src="img3.avif"
+            />
+
+            <div class="space-y-4 text-2xl">
+              <p>• The horse was faster than Alexander.</p>
+              <p>• Olga's experience was more dangerous than normal driving.</p>
+              <p>• That was the scariest moment of Alexander's life.</p>
+              <p>• It was one of the most extreme experiences ever.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 6 -->
+        <div class="slide h-full flex-col justify-center" id="slide6">
+          <div class="glass rounded-3xl p-10">
+            <h2 class="text-5xl font-bold mb-6">
+              What Did You Learn?
+            </h2>
+
+            <img
+              class="rounded-2xl w-full h-72 object-cover mb-6"
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop"
+            />
+
+            <p class="text-2xl mb-4">
+              <span class="font-bold text-cyan-400">Rony</span>
+              What did you learn from those experiences?
+            </p>
+
+            <p class="text-2xl text-gray-300">
+              <span class="font-bold text-pink-400">Olga</span>
+              We learned to be more careful and calmer in dangerous situations.
+            </p>
+          </div>
+        </div>
+
+        <!-- SLIDE 7 -->
+        <div class="slide h-full flex-col justify-center" id="slide7">
+          <div class="glass rounded-3xl p-10 text-center">
+            <h2 class="text-6xl font-bold mb-8">
+              Thank You!
+            </h2>
+
+            <p class="text-3xl text-gray-300 mb-10">
+              Questions?
+            </p>
+
+            <img
+              class="rounded-2xl w-full h-72 object-cover"
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop"
+            />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex justify-between mt-6">
+
+        <button
+          onclick="prevSlide()"
+          class="bg-white/10 hover:bg-white/20 px-8 py-4 rounded-2xl text-xl transition"
+        >
+          ← Previous
+        </button>
+
+        <button
+          onclick="nextSlide()"
+          class="bg-cyan-500 hover:bg-cyan-400 px-8 py-4 rounded-2xl text-xl font-bold transition"
+        >
+          Next →
+        </button>
+
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE WEBCAM SPACE -->
+    <div class="w-[35%] h-full border-l border-white/10 flex items-center justify-center">
+
+      <div class="w-[90%] h-[90%] glass rounded-3xl flex items-center justify-center">
+
+        <div class="text-center">
+          <h2 class="text-4xl font-bold mb-4">
+            Webcam Area
+          </h2>
+
+          <p class="text-gray-300 text-xl">
+            This space is reserved for the camera during the presentation.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    let currentSlide = 1;
+    const totalSlides = 7;
+
+    function showSlide(number){
+
+      document.querySelectorAll(".slide").forEach(slide=>{
+        slide.classList.remove("active");
+      });
+
+      document.getElementById(`slide${number}`).classList.add("active");
+    }
+
+    function nextSlide(){
+      currentSlide++;
+
+      if(currentSlide > totalSlides){
+        currentSlide = 1;
+      }
+
+      showSlide(currentSlide);
+    }
+
+    function prevSlide(){
+      currentSlide--;
+
+      if(currentSlide < 1){
+        currentSlide = totalSlides;
+      }
+
+      showSlide(currentSlide);
+    }
+  </script>
+
+</body>
+</html>
